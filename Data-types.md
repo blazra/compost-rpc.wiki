@@ -33,9 +33,9 @@ All primitive types are always transmitted in big-endian.
 
 Primitive types can be further wrapped into more complex types.
 
-- [Enums](./Enums)
-- Structs
-- Lists
+- [[Enums]]
+- [[Structs]]
+- [[Lists]]
 
 ## How you can use each type
 
