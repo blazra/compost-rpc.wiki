@@ -5,7 +5,7 @@ choose arguments and return values of several types. These types mostly make
 sense only in a context of Python definition file. Compost messages do not
 contain any metadata about contents, so it is basically possible to send
 anything. However, a type safe interface will be ensured by the [code generated
-from the definition file](./Generating-code.md).
+from the definition file](./Generating-code).
 
 This chapter goes through all the features and restrictions.
 
@@ -33,7 +33,7 @@ All primitive types are always transmitted in big-endian.
 
 Primitive types can be further wrapped into more complex types.
 
-- [Enums](./Enums.md)
+- [Enums](./Enums)
 - Structs
 - Lists
 
