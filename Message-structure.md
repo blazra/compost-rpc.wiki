@@ -2,8 +2,8 @@
 
 The common message structure is shown in the following diagram:
 
-![Message structure](image/getting_started/msg_structure.svg#gh-light-mode-only)
-![Message structure](image/getting_started/msg_structure_white.svg#gh-dark-mode-only)
+![Message structure](image/msg_structure.svg#gh-light-mode-only)
+![Message structure](image/msg_structure_white.svg#gh-dark-mode-only)
 
 | Field     | Size    | Description |
 | --------- | ------- | ----------- |
@@ -64,5 +64,5 @@ Response corresponding to result `0xFF`:
 
 `[0x01, 0x02, 0x10, 0x01, 0xFF, 0xXX, 0xXX, 0xXX]`
 
-![Read response](image/getting_started/example_read8_resp.svg#gh-light-mode-only)
-![Read response](image/getting_started/example_read8_resp_white.svg#gh-dark-mode-only)
+![Read response](image/example_read8_resp.svg#gh-light-mode-only)
+![Read response](image/example_read8_resp_white.svg#gh-dark-mode-only)
