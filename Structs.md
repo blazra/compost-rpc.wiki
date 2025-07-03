@@ -1,6 +1,6 @@
 # Structs
 
-Structs are created with {func}`~compost_rpc.struct` decorator. They may
+Structs are created with `compost_rpc.struct` decorator. They may
 contain primitive types, enums, bytes, strings, lists and even other structs.
 
 It is important to note that structs are basically invisible when inspecting
