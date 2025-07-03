@@ -5,7 +5,7 @@ The common message structure is shown in the following diagram:
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="./image/msg_structure.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./image/msg_structure_white.svg">
-  <img alt="Diagram of the common message structure" src="./image/msg_structure_white.svg">
+  <img alt="Diagram of the common message structure" src="./image/msg_structure.svg">
 </picture>
 
 
