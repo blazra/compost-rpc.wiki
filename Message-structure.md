@@ -61,8 +61,8 @@ corresponds to the following Compost message
 
 `[0x01, 0x02, 0x00, 0x01, 0x60, 0x00, 0x00, 0x00]`
 
-![Read request](image/getting_started/example_read8_req.svg#gh-light-mode-only)
-![Read request](image/getting_started/example_read8_req_white.svg#gh-dark-mode-only)
+![Read request](./image/example_read8_req.svg#gh-light-mode-only)
+![Read request](./image/example_read8_req_white.svg#gh-dark-mode-only)
 
 ### Response
 
