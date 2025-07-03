@@ -2,8 +2,10 @@
 
 The common message structure is shown in the following diagram:
 
-![Message structure](image/msg_structure.svg#gh-light-mode-only)
-![Message structure](image/msg_structure_white.svg#gh-dark-mode-only)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="image/msg_structure.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="image/msg_structure_white.svg">
+</picture>
 
 | Field     | Size    | Description |
 | --------- | ------- | ----------- |
