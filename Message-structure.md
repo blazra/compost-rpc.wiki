@@ -2,8 +2,8 @@
 
 The common message structure is shown in the following diagram:
 
-![Message structure](/docs/_static/image/getting_started/msg_structure.svg#gh-light-mode-only)
-![Message structure](/docs/_static/image/getting_started/msg_structure_white.svg#gh-dark-mode-only)
+![Message structure](image/getting_started/msg_structure.svg#gh-light-mode-only)
+![Message structure](image/getting_started/msg_structure_white.svg#gh-dark-mode-only)
 
 | Field     | Size    | Description |
 | --------- | ------- | ----------- |
@@ -55,8 +55,8 @@ corresponds to the following Compost message
 
 `[0x01, 0x02, 0x00, 0x01, 0x60, 0x00, 0x00, 0x00]`
 
-![Read request](/_static/image/getting_started/example_read8_req.svg#gh-light-mode-only)
-![Read request](/_static/image/getting_started/example_read8_req_white.svg#gh-dark-mode-only)
+![Read request](image/getting_started/example_read8_req.svg#gh-light-mode-only)
+![Read request](image/getting_started/example_read8_req_white.svg#gh-dark-mode-only)
 
 ### Response
 
@@ -64,5 +64,5 @@ Response corresponding to result `0xFF`:
 
 `[0x01, 0x02, 0x10, 0x01, 0xFF, 0xXX, 0xXX, 0xXX]`
 
-![Read response](/docs/_static/image/getting_started/example_read8_resp.svg#gh-light-mode-only)
-![Read response](/docs/_static/image/getting_started/example_read8_resp_white.svg#gh-dark-mode-only)
+![Read response](image/getting_started/example_read8_resp.svg#gh-light-mode-only)
+![Read response](image/getting_started/example_read8_resp_white.svg#gh-dark-mode-only)
